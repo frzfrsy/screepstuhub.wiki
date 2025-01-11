@@ -5,6 +5,4 @@ Screepstu is an open-source script hub created by Creepstu, SKEPPY0_0MAN, and Ha
 * Source: https://raw.githubusercontent.com/frzfrsy/screepstuhub/main/source
 * Loadstring:
 
-***
-
 `loadstring(game:HttpGet('https://raw.githubusercontent.com/frzfrsy/screepstuhub/main/source'))()`
